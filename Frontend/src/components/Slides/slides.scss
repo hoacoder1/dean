@@ -1,0 +1,132 @@
+.home-carousel {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    border-radius: 16px;
+    overflow: hidden;
+
+    .slide-item {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .image-wrapper {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .slide-image {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9; // Giữ đúng tỉ lệ ảnh (16:9)
+        object-fit: cover;
+        filter: brightness(0.85);
+        transition: transform 0.6s ease;
+    }
+
+    // Hover phóng to nhẹ ảnh
+    .slide-item:hover .slide-image {
+        transform: scale(1.03);
+    }
+
+    .slide-text {
+        position: absolute;
+        bottom: 5%;
+        left: 6%;
+        color: #fff;
+        max-width: 600px;
+        padding: 10px;
+
+        h2 {
+            font-size: clamp(18px, 3vw, 32px);
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        p {
+            font-size: clamp(12px, 1.8vw, 18px);
+            margin-bottom: 14px;
+        }
+
+        .slide-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .text-btn {
+            color: #fff !important;
+        }
+    }
+
+    .nav-btn {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 10;
+        opacity: 0.8;
+
+        &.left {
+            left: 10px;
+        }
+
+        &.right {
+            right: 10px;
+        }
+
+        &:hover {
+            opacity: 1;
+        }
+    }
+
+    .custom-dots {
+        position: absolute;
+        bottom: 12px;
+        width: 100%;
+        display: flex !important;
+        justify-content: center;
+
+        li {
+            margin: 0 6px;
+
+            button {
+                width: 10px;
+                height: 10px;
+                border-radius: 50%;
+                background: rgba(255, 255, 255, 0.5);
+                border: none;
+            }
+
+            &.slick-active button {
+                background: rgba(255, 255, 255, 0.95);
+            }
+        }
+    }
+
+    // 📱 Responsive điều chỉnh text và layout
+    @media (max-width: 768px) {
+        .slide-text {
+            bottom: 10%;
+            left: 5%;
+            max-width: 90%;
+            text-align: left;
+
+            h2 {
+                font-size: 18px;
+            }
+
+            p {
+                font-size: 14px;
+            }
+        }
+
+        .nav-btn {
+            transform: translateY(-50%) scale(0.7);
+
+
+        }
+    }
+}

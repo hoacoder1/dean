@@ -1,0 +1,73 @@
+.footer-container {
+  background-color: #111;
+  color: #ccc;
+  padding: 10px 80px;
+  // background-image: url("");
+  background-size: cover;
+  background-position: center;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-logo {
+  width: 160px;
+  margin-bottom: 5px;
+}
+
+.footer-title {
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  border-bottom: 1px dotted #444;
+  padding-bottom: 5px;
+}
+
+.footer-cert {
+  width: 120px;
+  margin-top: 10px;
+}
+
+.footer-list {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-list li {
+  margin: 6px 0;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.footer-list li:hover {
+  color: #fff;
+}
+
+.footer-form {
+  margin-top: 10px;
+}
+
+.footer-fanpage iframe {
+  border-radius: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    padding: 30px 20px;
+    text-align: left;
+  }
+  .footer-form {
+    display: flex;
+    justify-content: left;
+  }
+}
+
+.no-copy {
+    text-align: center;
+    padding: 10px;
+}

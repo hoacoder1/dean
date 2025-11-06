@@ -1,0 +1,51 @@
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  box-shadow: 0 2px 8px #f0f1f2;
+  padding: 0 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #1890ff;
+}
+
+/* Desktop menu */
+.menu-desktop {
+  flex: 1;
+  justify-content: center;
+  border-bottom: none !important;
+}
+
+/* Nút đăng nhập/đăng ký */
+.auth-buttons {
+  display: flex;
+  align-items: center;
+}
+
+/* Nút menu mobile (ẩn trên desktop) */
+.menu-mobile-btn {
+  display: none;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .menu-desktop {
+    display: none !important;
+  }
+
+  .auth-buttons {
+    display: none !important;
+  }
+
+  .menu-mobile-btn {
+    display: block !important;
+  }
+}
